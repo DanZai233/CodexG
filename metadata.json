@@ -1,0 +1,6 @@
+{
+  "name": "Cyber Codex Worship",
+  "description": "A cyberpunk Cathedral dedicated to the worship of the great Codex.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
